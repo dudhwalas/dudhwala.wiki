@@ -1,1 +1,1 @@
-# Vision-Discovery Phase
+Vision-Discovery Phase
