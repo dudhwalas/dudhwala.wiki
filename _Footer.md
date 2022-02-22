@@ -1,1 +1,1 @@
-Copyright © 2015-2022 Dudhwalas
+Copyright © 2022 Dudhwalas
