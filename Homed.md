@@ -1,1 +1,0 @@
-A app for milk delivery service providers.
